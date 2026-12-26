@@ -1,0 +1,29 @@
+{
+  "language": "en",
+  "scaler": {
+    "enabled": true,
+    "rules": [
+      {
+        "enabled": true,
+        "name": "Shota",
+        "tags": [ "shota" ],
+        "targetMode": 0,
+        "ratio": 0.80
+      },
+      {
+        "enabled": true,
+        "name": "Petite",
+        "tags": [ "petite" ],
+        "targetMode": 0,
+        "ratio": 0.80
+      },
+      {
+        "enabled": true,
+        "name": "BigGuy",
+        "tags": [ "bigguy" ],
+        "targetMode": 1,
+        "ratio": 1.15
+      }
+    ]
+  }
+}
