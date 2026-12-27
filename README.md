@@ -8,9 +8,9 @@ Zero-ESP, zero-PEX, zero-save-bloat pure SKSE plugin for **SexLab Framework P+**
 - **Tag-based scaling only**: Normal animations are left completely untouched so `OStim Anchor Align` can preserve natural height differences with IK.
 - **Drift-free restore**: Reads and restores raw `refScale` directly (never multiplied by race height), avoiding snowball drift across scenes.
 - **Default rules (fully customizable live via F1)**:
-  - `Shota` (`shota` → auto word-level Male, `0.80x` relative to partner)
   - `Petite` (`petite` → auto word-level Female, `0.80x` relative to partner)
   - `BigGuy` (`bigguy` → Male position, `1.15x`, strictly enlarges target only — never shrinks anyone)
+  - Additional custom tag rules can be added freely live via F1.
 - **Live F1 menu (no hotkeys)**: Adjust rules, tags, target modes, and ratios immediately during scenes via SKSE Menu Framework.
 - **Open localization**: Drop any UTF-8 JSON language file into `Data/SKSE/Plugins/SexLabScalerPP/lang/` and reload live (see [TRANSLATING.md](TRANSLATING.md)).
 - **Unified cross-save config**: Stored in `Data/SKSE/Plugins/SexLabScalerPP/config.json`.
@@ -23,7 +23,7 @@ Zero-ESP, zero-PEX, zero-save-bloat pure SKSE plugin for **SexLab Framework P+**
 - SexLab Framework P+ (`2.19.0` tested)
 - SKSE Menu Framework (`3.x`)
 
-> **Tip for OStim Anchor Align users:** Set `sSkipHeightTags = petite,shota,bigguy` under `[SexLab]` in `OStimAnchorAlign.ini` so both mods split responsibilities cleanly.
+> **Tip for OStim Anchor Align users:** Set `sSkipHeightTags = petite,bigguy` (plus any custom tags you configure) under `[SexLab]` in `OStimAnchorAlign.ini` so both mods split responsibilities cleanly.
 
 ## Building from Source
 
@@ -50,7 +50,7 @@ MIT License — see [LICENSE](LICENSE).
 
 - **极简 4 文件包**：仅 `SexLabScalerPP.dll`、`config.json`、`lang/en.json`、`lang/zh_CN.json`。
 - **只碰命中规则的标签动画**：普通动画完全不干预，交给 `OStim Anchor Align` 处理 IK 对齐；切回或结束自动精准还原原 `refScale`（零滚雪球）。
-- **默认规则（F1 随时改）**：`Shota`（`0.80x`）、`Petite`（`0.80x`）、`BigGuy`（`1.15x` 仅放大目标一方，不缩小任何人）。
+- **默认规则（F1 随时增删改）**：`Petite`（`0.80x`）、`BigGuy`（`1.15x` 仅放大目标一方，不缩小任何人），并可在 F1 中自由添加自定义标签规则。
 - **无热键即时生效**：通过 `SKSE Menu Framework`（F1）实时调整；幽灵化功能已拆分为独立插件 **SexLab Ghost PP**。
 - **开放本地化**：见 [TRANSLATING.md](TRANSLATING.md)。
 - **开源协议**：MIT（详见 [LICENSE](LICENSE)），净室重写，不含旧版代码或资产。
